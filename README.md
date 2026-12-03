@@ -4,6 +4,9 @@ Flags SerpApi Google Search responses that return HTTP 200 and look normal, but 
 different query than the one that was sent. It reads only the response, so it can run on
 every call in production. Python, standard library only.
 
+[`FAQ.md`](FAQ.md) answers the questions behind most "my results look wrong" reports: what to
+check in the response, what to change, and which errors cost a search.
+
 ```sh
 python serpcheck.py response.json more.json ...          # saved responses
 export SERPAPI_KEY=...
