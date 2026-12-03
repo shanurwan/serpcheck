@@ -1,0 +1,94 @@
+{
+ "search_metadata": {
+  "id": "6b11132cc8816b0f709e17c7",
+  "status": "Success",
+  "created_at": "2026-12-03 06:58:52 UTC",
+  "google_url": "https://www.google.com/search?q=%22connection+pool+exhausted%22+redis&oq=%22connection+pool+exhausted%22+redis&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "\"connection pool exhausted\" redis",
+  "google_domain": "google.com",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "\"connection pool exhausted\" redis",
+  "total_results": 48,
+  "time_taken_displayed": 0.33,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "Too many connections · Issue #177 · redis/go-redis",
+   "link": "https://github.com/redis/go-redis/issues/177",
+   "snippet": "I have a project that I recently deployed to AWS using elasticache. When load testing to 500 requests per second, we found that the host was ...",
+   "date": "Oct 19, 2015"
+  },
+  {
+   "position": 2,
+   "title": "Redis Connection Management Best Practices",
+   "link": "https://oneuptime.com/blog/post/2026-03-31-redis-connection-management-best-practices/view",
+   "snippet": "Learn how to manage Redis connections effectively - covering connection pooling, keep-alives, client configuration, and avoiding common pitfalls ...",
+   "snippet_highlighted_words": [
+    "Redis"
+   ],
+   "date": "Mar 31, 2026"
+  },
+  {
+   "position": 3,
+   "title": "nappa85/redis_dumbpool: Really dumb Redis connection ...",
+   "link": "https://github.com/nappa85/redis_dumbpool",
+   "snippet": "The Pool can be inited with a number of active connections. Every time a connection is requested from the pool, it's popped from the Vec and tested before being ..."
+  },
+  {
+   "position": 4,
+   "title": "Connection pooling opened too many connections to redis ...",
+   "link": "https://github.com/redis/lettuce/issues/860",
+   "snippet": "Hi, currently I'm working on using lettuce as the redis client. We want to do pipeline and from what I understand, since async pipeline ...",
+   "snippet_highlighted_words": [
+    "redis"
+   ],
+   "date": "Sep 19, 2018"
+  },
+  {
+   "position": 5,
+   "title": "How to validate if redis pooling configuration is working?",
+   "link": "https://stackoverflow.com/questions/72480468/redis-cache-pool-how-to-validate-if-redis-pooling-configuration-is-working",
+   "snippet": "I have a redis cache connection for my application. Which recently got stalled due to connections increase. I have implemented connection ...",
+   "snippet_highlighted_words": [
+    "redis"
+   ]
+  },
+  {
+   "position": 6,
+   "title": "Connection pool best practices for cluster proxy mode",
+   "link": "https://help.aliyun.com/en/redis/use-cases/best-practices-for-the-connection-pool-feature-of-the-proxy-mode-for-cluster-instances",
+   "snippet": "The connection pool in cluster proxy mode reuses proxy-to-DB connections, preventing backend connection exhaustion from stateful commands ...",
+   "date": "Jun 2, 2026"
+  },
+  {
+   "position": 7,
+   "title": "Closing unused connections · Issue #1389 · redis/redis-py",
+   "link": "https://github.com/redis/redis-py/issues/1389",
+   "snippet": "This limits the number of connections that can be created. The default ConnectionPool will raise an error if you try to exceed the number of ...",
+   "date": "Aug 28, 2020"
+  },
+  {
+   "position": 8,
+   "title": "Redis connection pool timeout - Uncategorized",
+   "link": "https://www.thethingsnetwork.org/forum/t/redis-connection-pool-timeout/34863",
+   "snippet": "Could someone explain the cause for “redis connection poll timeout” and how it should be resolved? This is causing glitches in my ttn ...",
+   "snippet_highlighted_words": [
+    "redis"
+   ],
+   "date": "Feb 27, 2020"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=%22connection+pool+exhausted%22+redis&start=10"
+ },
+ "ai_overview": {
+  "page_token": "trimmed"
+ }
+}

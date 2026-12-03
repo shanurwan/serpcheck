@@ -1,0 +1,100 @@
+{
+ "search_metadata": {
+  "id": "6b1112eabad3e1d9f530e85c",
+  "status": "Success",
+  "created_at": "2026-12-03 06:57:46 UTC",
+  "google_url": "https://www.google.com/search?q=postgres&oq=postgres&sourceid=chrome&ie=UTF-8&as_epq=connection pool exhausted"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "postgres",
+  "google_domain": "google.com",
+  "device": "desktop",
+  "as_epq": "connection pool exhausted"
+ },
+ "search_information": {
+  "query_displayed": "postgres \"connection pool exhausted\"",
+  "total_results": 64,
+  "time_taken_displayed": 0.16,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "PostgreSQL Connection Exhaustion: Detection, Diagnosis ...",
+   "link": "https://www.netdata.cloud/guides/postgres/postgres-connection-exhaustion/",
+   "snippet": "Detect, diagnose, and prevent PostgreSQL connection exhaustion caused by pool leaks, idle-in-transaction sessions, and missing connection limits.",
+   "snippet_highlighted_words": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "position": 2,
+   "title": "Database Connection Pool Exhaustion: A Common ...",
+   "link": "https://www.linkedin.com/posts/codwithadnan_systemdesign-backendengineering-postgresql-activity-7493801022499438593-wj1W",
+   "snippet": "Common causes include: Long-running queries Transactions kept open too long Connection leaks High request concurrency Slow operations inside ...",
+   "date": "3 months ago"
+  },
+  {
+   "position": 3,
+   "title": "Connection Pool Exhaustion | Rails Anti-Pattern - USEO",
+   "link": "https://useo.tech/anti-patterns/connection-pool-exhaustion/",
+   "snippet": "PostgreSQL runs out of available connections, and every new query raises ActiveRecord::ConnectionNotEstablished or could not open a new connection in 5.000 ...",
+   "snippet_highlighted_words": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "position": 4,
+   "title": "Re: How to handle disconnect on connection pools",
+   "link": "https://www.postgresql.org/message-id/CADpKL+1_tCVQmv-BZ=aM38N8RL4sVFfZKeOtCoPgJAXLw892Hg@mail.gmail.com",
+   "snippet": "The connection pool should detect a broken connection and replace it > with a fresh one, but this means you will get as many failures as > ...",
+   "date": "Jan 26, 2015"
+  },
+  {
+   "position": 5,
+   "title": "PostgreSQL connection pool",
+   "link": "https://docs.servant.dev/en/latest/cookbook/db-postgres-pool/PostgresPool.html",
+   "snippet": "The resource pool abstraction allows us to flexibly set up a whole bunch of PostgreSQL connections tailored to our needs and then to forget about it all",
+   "snippet_highlighted_words": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "position": 6,
+   "title": "Connection Exhaustion - #6 by Ayub_Shah - Questions",
+   "link": "https://community.n8n.io/t/connection-exhaustion/316784/6?tl=en",
+   "snippet": "I'm running multiple n8n workers with several workflows hitting the same PostgreSQL database. Everything works fine at low traffic, ...",
+   "snippet_highlighted_words": [
+    "PostgreSQL"
+   ],
+   "date": "Sep 26, 2026"
+  },
+  {
+   "position": 7,
+   "title": "Connection Exhaustion - #4 by Niffzy - Questions",
+   "link": "https://community.n8n.io/t/connection-exhaustion/316784/4",
+   "snippet": "Hi @Brooks_Kathy I would treat this as a connection management problem, not simply increase PostgreSQL's max_connections.",
+   "snippet_highlighted_words": [
+    "PostgreSQL's"
+   ],
+   "date": "Sep 26, 2026"
+  },
+  {
+   "position": 8,
+   "title": "PostgreSQL Connection Exhaustion /proc/net/tcp Analysis Guide",
+   "link": "https://www.serverscout.ie/blog/debugging-postgresql-connection-pool-exhaustion-proc-net-tcp-socket-state-analysis",
+   "snippet": "Connection pool exhaustion often manifests as phantom connections — sockets that appear available to PostgreSQL but remain unusable due to ...",
+   "snippet_highlighted_words": [
+    "PostgreSQL"
+   ],
+   "date": "Sep 1, 2025"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?as_epq=connection+pool+exhausted&device=desktop&engine=google&google_domain=google.com&q=postgres+%22connection+pool+exhausted%22&start=10"
+ },
+ "ai_overview": {
+  "page_token": "trimmed"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "search_metadata": {
+  "id": "6b0fe78426e019b4cb43972b",
+  "status": "Success",
+  "created_at": "2026-12-02 09:40:20 UTC",
+  "google_url": "https://www.google.com/search?q=retry+backoff&oq=retry+backoff&sourceid=chrome&ie=UTF-8&as_dt=e&as_sitesearch=medium.com"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "retry backoff",
+  "google_domain": "google.com",
+  "device": "desktop",
+  "as_dt": "e",
+  "as_sitesearch": "medium.com"
+ },
+ "search_information": {
+  "query_displayed": "retry backoff -site:medium.com",
+  "total_results": 2980000,
+  "time_taken_displayed": 0.27,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "Retry with backoff pattern - AWS Prescriptive Guidance",
+   "link": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/retry-backoff.html",
+   "snippet": "The retry with backoff pattern improves application stability by transparently retrying operations that fail due to transient errors.",
+   "snippet_highlighted_words": [
+    "improves application stability"
+   ],
+   "date": "Aug 6, 2023"
+  },
+  {
+   "position": 2,
+   "title": "Retrying and Exponential Backoff: Smart Strategies for ...",
+   "link": "https://www.hackerone.com/blog/retrying-and-exponential-backoff-smart-strategies-robust-software",
+   "snippet": "Exponential backoff involves increasing the delay between retry attempts exponentially. This approach balances the need to retry operations ...",
+   "snippet_highlighted_words": [
+    "increasing the delay between retry attempts exponentially"
+   ],
+   "date": "Dec 14, 2023"
+  },
+  {
+   "position": 3,
+   "title": "RetryBackoffSpec (reactor-core 3.9.0)",
+   "link": "https://projectreactor.io/docs/core/release/api/reactor/util/retry/RetryBackoffSpec.html",
+   "snippet": "A Retry strategy based on exponential backoffs, with configurable features. Use Retry.backoff(long, Duration) to obtain a preconfigured instance to start with.",
+   "snippet_highlighted_words": [
+    "Retry strategy based on exponential backoffs"
+   ]
+  },
+  {
+   "position": 4,
+   "title": "Retries - Exponential Backoff and Jitter, Visualized",
+   "link": "https://encore.dev/blog/retries",
+   "snippet": "Exponential backoff is a much safer way of retrying, balancing user experience with safety. Jitter adds an extra layer of protection, ...",
+   "snippet_highlighted_words": [
+    "Exponential backoff is a much safer way of retrying"
+   ],
+   "date": "Oct 10, 2023"
+  },
+  {
+   "position": 5,
+   "title": "Better Retries with Exponential Backoff and Jitter",
+   "link": "https://www.baeldung.com/resilience4j-backoff-jitter",
+   "snippet": "Exponential backoff is a common strategy for handling retries of failed network calls. In simple terms, the clients wait progressively longer ...",
+   "snippet_highlighted_words": [
+    "Exponential backoff is a common strategy for handling retries"
+   ],
+   "date": "Aug 6, 2025"
+  },
+  {
+   "position": 6,
+   "title": "Retry and Backoff: Definition and Example",
+   "link": "https://automationace.com/resources/glossary/retry-and-backoff",
+   "snippet": "A retry repeats a failed request; backoff waits progressively longer between retries so a struggling service has time to recover.",
+   "snippet_highlighted_words": [
+    "A retry repeats a failed request"
+   ]
+  },
+  {
+   "position": 7,
+   "title": "Implement retries with exponential backoff - .NET",
+   "link": "https://learn.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/implement-retries-exponential-backoff",
+   "snippet": "Retries with exponential backoff is a technique that retries an operation, with an exponentially increasing wait time, up to a maximum retry ...",
+   "snippet_highlighted_words": [
+    "Retries with exponential backoff"
+   ],
+   "date": "Apr 12, 2022"
+  },
+  {
+   "position": 8,
+   "title": "Retry with Backoff: Definition and Examples",
+   "link": "https://aiengineeringfromscratch.com/glossary/retry-with-backoff",
+   "snippet": "What is Retry with Backoff? Repeating a failed transient operation after progressively longer delays, usually with randomized jitter and a strict retry limit.",
+   "snippet_highlighted_words": [
+    "Repeating a failed transient operation after progressively longer delays"
+   ]
+  },
+  {
+   "position": 9,
+   "title": "Retries & Exponential Backoff - Deep Dive",
+   "link": "https://www.youtube.com/watch?v=EW2Cc0r2mbc",
+   "snippet": "A dive into the important concept of retries with exponential backoff in distributed systems. Learn how this error-handling strategy ...",
+   "date": "1 year ago"
+  },
+  {
+   "position": 10,
+   "title": "What Is Retry with Exponential Backoff?",
+   "link": "https://quokkalabs.com/glossary/retry-with-exponential-backoff/",
+   "snippet": "Retry with exponential backoff is a reliability pattern that retries a failed request after a delay that grows exponentially with each attempt, usually with ...",
+   "snippet_highlighted_words": [
+    "retries a failed request after a delay that grows exponentially with each attempt"
+   ]
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?as_dt=e&as_sitesearch=medium.com&device=desktop&engine=google&google_domain=google.com&q=retry+backoff+-site%3Amedium.com&start=10"
+ }
+}

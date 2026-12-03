@@ -1,0 +1,117 @@
+{
+ "search_metadata": {
+  "id": "6b111252d18169776d913065",
+  "status": "Success",
+  "created_at": "2026-12-03 06:55:14 UTC",
+  "google_url": "https://www.google.com/search?q=kubernets+pod+evction&oq=kubernets+pod+evction&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "kubernets pod evction",
+  "google_domain": "google.com",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "kubernets pod evction",
+  "total_results": 70,
+  "time_taken_displayed": 0.2,
+  "organic_results_state": "Some results for exact spelling but showing fixed spelling",
+  "spelling_fix": "kubernetes pod eviction",
+  "showing_results_for": "kubernetes pod eviction"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "How Kubernetes Evicts Pods",
+   "link": "https://medium.com/@kittipat_1413/how-kubernetes-evicts-pods-understanding-resource-limits-requests-and-priority-b7a9dae1a1f2?source=rss-9a9c37d4f3bb------2",
+   "snippet": "No information is available for this page."
+  },
+  {
+   "position": 2,
+   "title": "Kubernetes pod eviction and traffic draining for to be ...",
+   "link": "https://devops.stackexchange.com/questions/14692/kubernetes-pod-eviction-and-traffic-draining-for-to-be-evicted-pod",
+   "snippet": "I'm trying understand to Kuberentes pod eviction behaviour and when it decides to terminate a pod how it manages that no request should be in process state ...",
+   "date": "Sep 17, 2021"
+  },
+  {
+   "position": 3,
+   "title": "Kubernetes Eviction Policies for Handling Low RAM and ...",
+   "link": "https://www.alibabacloud.com/blog/kubernetes-eviction-policies-for-handling-low-ram-and-disk-space-situations---part-2_595203",
+   "snippet": "In this tutorial, we'll show you how you can deal with low RAM and disk space situations with Kubernetes eviction policies.",
+   "snippet_highlighted_words": [
+    "how you can deal with low RAM and disk space situations"
+   ],
+   "date": "Aug 6, 2019"
+  },
+  {
+   "position": 4,
+   "title": "How to identify pod eviction policy? - kubernetes",
+   "link": "https://stackoverflow.com/questions/55340920/how-to-identify-pod-eviction-policy",
+   "snippet": "I have a Kubernetes cluster deployed on GCP with a single node, 4 CPU's and 15GB memory. There are a few pods with all the pods bound to the persistent ...",
+   "date": "7 years ago"
+  },
+  {
+   "position": 5,
+   "title": "Pod scheduling/eviction relationship with requests/limits",
+   "link": "https://stackoverflow.com/questions/60790213/kubernetes-pod-scheduling-eviction-relationship-with-requests-limits",
+   "snippet": "If I have a node with 16 GB RAM and pods that have a memory request of 1GB and memory limit of 4GB, how many of these pods will be scheduled on the node? ...",
+   "date": "6 years ago"
+  },
+  {
+   "position": 6,
+   "title": "Kubernetes Pod Evicted: Causes, Debugging, Prevention",
+   "link": "https://kubernetes.recipes/recipes/troubleshooting/debug-pod-eviction-reasons/",
+   "snippet": "Eviction is the kubelet (or API) removing the whole pod, which ends as Failed/Evicted and is recreated by its controller, possibly on another ...",
+   "snippet_highlighted_words": [
+    "Eviction is the kubelet (or API) removing the whole pod"
+   ],
+   "date": "Mar 19, 2026"
+  },
+  {
+   "position": 7,
+   "title": "Kubernetes Eviction Policies for Handling Low RAM and ...",
+   "link": "https://www.alibabacloud.com/blog/595202",
+   "snippet": "Kubernetes evicts Pods from a node to fix low RAM and low disk space problems. Kubelet has configuration settings for defining resource ...",
+   "snippet_highlighted_words": [
+    "Kubernetes evicts Pods from a node"
+   ],
+   "date": "Aug 6, 2019"
+  },
+  {
+   "position": 8,
+   "title": "Understanding Kubernetes eviction algorithm",
+   "link": "https://stackoverflow.com/questions/74695564/understanding-kubernetes-eviction-algorithm",
+   "snippet": "In have a situation where the node has 4GB memory and actual memory usage looks as below: PodMemory RequestedMemory LimitMemory Used12.0 GiB3.0 GiB1.0 ...",
+   "date": "3 years ago"
+  },
+  {
+   "position": 9,
+   "title": "How to force Eviction on a Kubernetes Cluster (minikube)",
+   "link": "https://stackoverflow.com/questions/63887024/how-to-force-eviction-on-a-kubernetes-cluster-minikube",
+   "snippet": "I am relatively new to Kubernetes, and have a current task to debug Eviction pods on my work. I'm trying to replicate the behaviour on a local k8s cluster ...",
+   "date": "6 years ago"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=kubernetes+pod+eviction&start=10"
+ },
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "Pod eviction in Kubernetes is [Highlight start] the process of terminating one or more Pods on a Node to reclaim resources, maintain cluster stability, or perform maintenance [Highlight end] . When a Pod is evicted due to resource exhaustion, Kubernetes sets its phase to Failed with the reason Evicted, and its managing controller (like a Deployment) typically schedules a replacement Pod on a healthy Node.",
+    "snippet_highlighted_words": [
+     "[Highlight start] the process of terminating one or more Pods on a Node to reclaim resources, maintain cluster stability, or perform maintenance [Highlight end]"
+    ],
+    "snippet_inline_code": [
+     "Failed",
+     "Evicted"
+    ],
+    "reference_indexes": [
+     0,
+     6
+    ]
+   }
+  ]
+ }
+}

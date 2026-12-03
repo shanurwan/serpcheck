@@ -1,0 +1,123 @@
+{
+ "search_metadata": {
+  "id": "6b0fe77d4e12bd1bf68cd37f",
+  "status": "Success",
+  "created_at": "2026-12-02 09:40:13 UTC",
+  "google_url": "https://www.google.com/search?q=kubernetes+pod+eviction&oq=kubernetes+pod+eviction&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "kubernetes pod eviction",
+  "google_domain": "google.com",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "kubernetes pod eviction",
+  "total_results": 158,
+  "time_taken_displayed": 0.22,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "Scheduling, Preemption and Eviction",
+   "link": "https://kubernetes.io/docs/concepts/scheduling-eviction/",
+   "snippet": "Eviction is the process of terminating one or more Pods on Nodes. Scheduling. Kubernetes Scheduler · Running Multiple Schedulers · Assigning ...",
+   "snippet_highlighted_words": [
+    "Eviction",
+    "Pods",
+    "Kubernetes"
+   ],
+   "date": "Jul 27, 2026"
+  },
+  {
+   "position": 2,
+   "title": "Understanding Kubernetes Evicted Pods",
+   "link": "https://www.sysdig.com/blog/kubernetes-pod-evicted",
+   "snippet": "Eviction is a process where a Pod assigned to a Node is asked for termination. One of the most common cases in Kubernetes is Preemption, ...",
+   "snippet_highlighted_words": [
+    "Eviction is a process where a Pod assigned to a Node is asked for termination"
+   ],
+   "date": "Sep 20, 2022"
+  },
+  {
+   "position": 3,
+   "title": "Kubernetes pods evicted: understanding why! | Padok",
+   "link": "https://www.theodo.com/blog/why-are-your-kubernetes-pods-evicted",
+   "snippet": "When a node reaches its disk or memory limit, an eviction process is started to free some resources. If a Pod has a request on the CPU resource ...",
+   "snippet_highlighted_words": [
+    "eviction",
+    "Pod"
+   ],
+   "date": "Jan 20, 2026"
+  },
+  {
+   "position": 4,
+   "title": "How to evict pods in kubernetes?",
+   "link": "https://stackoverflow.com/questions/74692485/how-to-evict-pods-in-kubernetes",
+   "snippet": "I'm testing a trigger i set on my k8s cluster. What it does it that detects if a pod is evicted. So to test I ran kubectl drain --ignore-daemonsets --force ...",
+   "date": "3 years ago"
+  },
+  {
+   "position": 5,
+   "title": "Understanding Pod Eviction in Kubernetes: What It Means ...",
+   "link": "https://medium.com/devpulse/understanding-pod-eviction-in-kubernetes-what-it-means-and-how-to-respond-428bcc66c9bf",
+   "snippet": "Pod eviction occurs when a Kubernetes node is under resource pressure – typically memory or disk space – and needs to reclaim resources to keep ...",
+   "snippet_highlighted_words": [
+    "Pod eviction occurs when a Kubernetes node is under resource pressure"
+   ],
+   "date": "2 years ago"
+  },
+  {
+   "position": 6,
+   "title": "Kubernetes Evicted Pods: Causes and Prevention - Plural.sh",
+   "link": "https://www.plural.sh/blog/kubernetes-evicted-pods-causes-and-prevention/",
+   "snippet": "A Kubernetes evicted pod is usually a symptom of a node running short of a resource, but resource pressure is not the only cause. The kubelet ...",
+   "snippet_highlighted_words": [
+    "is usually a symptom of a node running short of a resource"
+   ],
+   "date": "Sep 3, 2026"
+  },
+  {
+   "position": 7,
+   "title": "Eviction",
+   "link": "https://kubernetes.io/docs/reference/kubernetes-api/lifecycle/eviction-v1alpha1/",
+   "snippet": "Eviction initiates an eviction process, which should ideally result in a graceful eviction of a .spec.target (e.g. termination of a pod).",
+   "snippet_highlighted_words": [
+    "Eviction initiates an eviction process"
+   ],
+   "date": "Aug 26, 2026"
+  },
+  {
+   "position": 8,
+   "title": "How to evict and migrate a pod in Kubernetes?",
+   "link": "https://support.hpe.com/hpesc/public/docDisplay?docId=sf000106776en_us&docLocale=en_US",
+   "snippet": "Once the node is cordoned, the eviction process starts. Eviction allows the pods to terminate gracefully and rescheduled the pods on other available nodes.",
+   "snippet_highlighted_words": [
+    "Eviction allows the pods to terminate gracefully"
+   ]
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=kubernetes+pod+eviction&start=10"
+ },
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "Pod eviction in Kubernetes is [Highlight start] the process of terminating one or more Pods on a Node to reclaim resources, maintain cluster stability, or perform maintenance [Highlight end] . When a Pod is evicted due to resource exhaustion, Kubernetes sets its phase to Failed with the reason Evicted, and its managing controller (like a Deployment) typically schedules a replacement Pod on a healthy Node.",
+    "snippet_highlighted_words": [
+     "[Highlight start] the process of terminating one or more Pods on a Node to reclaim resources, maintain cluster stability, or perform maintenance [Highlight end]"
+    ],
+    "snippet_inline_code": [
+     "Failed",
+     "Evicted"
+    ],
+    "reference_indexes": [
+     0,
+     6
+    ]
+   }
+  ]
+ }
+}

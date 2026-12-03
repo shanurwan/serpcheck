@@ -1,0 +1,126 @@
+{
+ "search_metadata": {
+  "id": "6b1112ffe976d0beb02a6490",
+  "status": "Success",
+  "created_at": "2026-12-03 06:58:07 UTC",
+  "google_url": "https://www.google.com/search?q=%22pod+has+unbound+immediate+PersistentVolumeClaims%22&oq=%22pod+has+unbound+immediate+PersistentVolumeClaims%22&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "\"pod has unbound immediate PersistentVolumeClaims\"",
+  "google_domain": "google.com",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "\"pod has unbound immediate PersistentVolumeClaims\"",
+  "total_results": 4120,
+  "time_taken_displayed": 0.19,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "kubernetes - pod has unbound PersistentVolumeClaims",
+   "link": "https://stackoverflow.com/questions/52668938/pod-has-unbound-persistentvolumeclaims",
+   "snippet": "When I push my deployments, for some reason, I'm getting the error on my pods: pod has unbound PersistentVolumeClaims Here are my YAML below: This is ...",
+   "date": "8 years ago"
+  },
+  {
+   "position": 2,
+   "title": "Pod has unbound immediate persistent volume claims",
+   "link": "https://portworx.com/blog/pod-has-unbound-immediate-persistent-volume-claims/",
+   "snippet": "Troubleshoot the 'Pod has unbound immediate PersistentVolumeClaims' error in Kubernetes. Learn causes, fix steps, and how to avoid unbound ...",
+   "snippet_highlighted_words": [
+    "Pod has unbound immediate PersistentVolumeClaims"
+   ],
+   "date": "Feb 18, 2025"
+  },
+  {
+   "position": 3,
+   "title": "Fix: Pod Has Unbound Immediate PersistentVolumeClaims",
+   "link": "https://simplyblock.io/blog/pod-has-unbound-immediate-persistentvolumeclaims/",
+   "snippet": "Pod Has Unbound Immediate PersistentVolumeClaims: Causes and Fixes · 1. No default StorageClass to fall back on. · 2. The claim names a ...",
+   "snippet_highlighted_words": [
+    "Pod Has Unbound Immediate PersistentVolumeClaims"
+   ],
+   "date": "Aug 13, 2026"
+  },
+  {
+   "position": 4,
+   "title": "Fix 'Unbound Immediate PersistentVolumeClaims' Error",
+   "link": "https://codingprotocols.com/blog/fix-pod-unbound-persistentvolumeclaims",
+   "snippet": "Quick answer. Your pod is stuck Pending with 'pod has unbound immediate PersistentVolumeClaims' because its PVC never bound to a PV.",
+   "snippet_highlighted_words": [
+    "pod has unbound immediate PersistentVolumeClaims"
+   ],
+   "date": "Jul 2, 2026"
+  },
+  {
+   "position": 5,
+   "title": "pod has unbound immediate PersistentVolumeClaims ...",
+   "link": "https://access.redhat.com/solutions/4961701",
+   "snippet": "pod has unbound immediate PersistentVolumeClaims (repeated X times) in OpenShift 4.X. Solution Verified - Updated August 9 2024 at 3:59 AM -. English.",
+   "snippet_highlighted_words": [
+    "pod has unbound immediate PersistentVolumeClaims"
+   ]
+  },
+  {
+   "position": 6,
+   "title": "amazon eks - Kubernetes pod has unbound immediate ...",
+   "link": "https://serverfault.com/questions/986553/kubernetes-pod-has-unbound-immediate-persistentvolumeclaims-eks",
+   "snippet": "Kubernetes pod has unbound immediate PersistentVolumeClaims (eks) · Ask Question. Asked 7 years, 1 month ago. Modified 5 years, 8 months ago.",
+   "snippet_highlighted_words": [
+    "pod has unbound immediate PersistentVolumeClaims"
+   ]
+  },
+  {
+   "position": 7,
+   "title": "0/1 nodes are available: 1 No preemption victims found for ...",
+   "link": "https://discuss.kubernetes.io/t/pod-has-unbound-immediate-persistentvolumeclaims-preemption-0-1-nodes-are-available-1-no-preemption-victims-found-for-incoming-pod/22198",
+   "snippet": "Pod has unbound immediate PersistentVolumeClaims. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.",
+   "snippet_highlighted_words": [
+    "Pod has unbound immediate PersistentVolumeClaims"
+   ],
+   "date": "Dec 6, 2022"
+  },
+  {
+   "position": 8,
+   "title": "pod has unbound immediate persistentvolumeclaims #237",
+   "link": "https://github.com/hashicorp/consul-helm/issues/237",
+   "snippet": "Hi I am trying to run consul on Kubernetes using the repo. I get the error \"pod has unbound immediate persistentvolumeclaims \".",
+   "snippet_highlighted_words": [
+    "pod has unbound immediate persistentvolumeclaims"
+   ],
+   "date": "Sep 26, 2019"
+  },
+  {
+   "position": 9,
+   "title": "unbound immediate PersistentVolumeClaims error",
+   "link": "https://discuss.elastic.co/t/eck-operator-unbound-immediate-persistentvolumeclaims-error/307558",
+   "snippet": "But getting error: Warning FailedScheduling 18s default-scheduler 0/1 nodes are available: 1 pod has unbound immediate PersistentVolumeClaims. I ...",
+   "snippet_highlighted_words": [
+    "pod has unbound immediate PersistentVolumeClaims"
+   ],
+   "date": "Jun 18, 2022"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=%22pod+has+unbound+immediate+PersistentVolumeClaims%22&start=10"
+ },
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "The Kubernetes error pod has unbound immediate PersistentVolumeClaims means your pod is waiting to be scheduled because one or more of its PersistentVolumeClaims (PVCs) are stuck in a Pending state.",
+    "snippet_inline_code": [
+     "pod has unbound immediate PersistentVolumeClaims",
+     "Pending"
+    ],
+    "reference_indexes": [
+     0,
+     1
+    ]
+   }
+  ]
+ }
+}

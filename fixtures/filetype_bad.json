@@ -1,0 +1,111 @@
+{
+ "search_metadata": {
+  "id": "6b0fe787eabc4de3239e2f22",
+  "status": "Success",
+  "created_at": "2026-12-02 09:40:23 UTC",
+  "google_url": "https://www.google.com/search?q=incident+response+plan+filetype%3Apdf&oq=incident+response+plan+filetype%3Apdf&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "incident response plan filetype:pdf",
+  "google_domain": "google.com",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "incident response plan filetype:pdf",
+  "total_results": 61,
+  "time_taken_displayed": 0.21,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "Cybersecurity Incident Response Plan",
+   "link": "https://edge.arista.com/wp-content/uploads/website-PDFs/eBook_Building_an_Incident_Response_Plan.pdf",
+   "snippet": "A cybersecurity incident response plan needs to have six components: The first step is implementing warning systems that alert when a breach or attempted ...",
+   "snippet_highlighted_words": [
+    "incident response plan"
+   ]
+  },
+  {
+   "position": 2,
+   "title": "Cyber Security Incident Response Plan",
+   "link": "https://www.dataguard.com/cyber-security/incident-response-plan/",
+   "snippet": "The key components of a Cyber Security Incident Response Plan include identification, containment, investigation, communication, and recovery.",
+   "snippet_highlighted_words": [
+    "identification, containment, investigation, communication, and recovery"
+   ]
+  },
+  {
+   "position": 3,
+   "title": "Incident Response Plans: A How-To Guide | BCLP",
+   "link": "https://www.jdsupra.com/legalnews/incident-response-plans-a-how-to-guide-39678/",
+   "snippet": "The plan assigns a specific person or group to lead an investigation. The plan provides a clear plan for escalating information about an ...",
+   "snippet_highlighted_words": [
+    "The plan assigns a specific person or group to lead an investigation"
+   ],
+   "date": "Mar 23, 2017"
+  },
+  {
+   "position": 4,
+   "title": "What Is an Incident Response Plan (IRP)?",
+   "link": "https://nordlayer.com/learn/threat-management/incident-response-plan/",
+   "snippet": "An incident response plan (IRP) is a written document that provides instructions for detecting, responding to, and recovering from cybersecurity incidents.",
+   "snippet_highlighted_words": [
+    "incident response plan",
+    "incidents"
+   ]
+  },
+  {
+   "position": 5,
+   "title": "Do you have an Incident Response Plan? Here is a Checklist",
+   "link": "https://wesecureapp.com/blog/do-you-have-an-incident-response-plan-here-is-a-checklist/",
+   "snippet": "An Incident Response Plan should have 6 steps: · Plan · Detect · Quarantine · Remediate · Returning back to Normal · Review. incident management plan. Plan – ...",
+   "snippet_highlighted_words": [
+    "An Incident Response Plan should have 6 steps"
+   ]
+  },
+  {
+   "position": 6,
+   "title": "What is an incident response plan, and do you need one?",
+   "link": "https://webitservices.com/incident-response-plan-definition/",
+   "snippet": "How do we respond?”An incident response plan attempts to anticipate likely risks and incidents and then plan appropriate responses.",
+   "snippet_highlighted_words": [
+    "attempts to anticipate likely risks and incidents"
+   ],
+   "date": "Jul 26, 2022"
+  },
+  {
+   "position": 7,
+   "title": "Cybersecurity Incident Response Plan: Steps & Guide",
+   "link": "https://sprinto.com/blog/cybersecurity-incident-response-plan/",
+   "snippet": "Learn what a Cybersecurity Incident Response Plan is, why it's crucial, and how to build one. Follow our guide to secure your organization. Start now!",
+   "snippet_highlighted_words": [
+    "Learn what a Cybersecurity Incident Response Plan is"
+   ]
+  },
+  {
+   "position": 8,
+   "title": "Creating An Incident Response Plan Template",
+   "link": "https://www.techno-pm.com/blogs/consulting-fundamentals/creating-an-incident-response-plan-template",
+   "snippet": "An IRP serves as a strategic framework that outlines the procedures to be followed in response to security breaches or data compromises,",
+   "snippet_highlighted_words": [
+    "response"
+   ],
+   "date": "Sep 23, 2026"
+  },
+  {
+   "position": 9,
+   "title": "How to Create an Incident Response Plan",
+   "link": "https://www.hbs.net/blog/creating-an-incident-response-plan",
+   "snippet": "Creating an incident response plan is critical for the stability of any organization, and setting one up does not have to be stressful with ...",
+   "snippet_highlighted_words": [
+    "Creating an incident response plan is critical for the stability of any organization"
+   ],
+   "date": "Feb 23, 2026"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=incident+response+plan+filetype%3Apdf&start=10"
+ }
+}

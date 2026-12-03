@@ -1,0 +1,122 @@
+{
+ "search_metadata": {
+  "id": "6b11132f2338ef9ec59aa233",
+  "status": "Success",
+  "created_at": "2026-12-03 06:58:55 UTC",
+  "google_url": "https://www.google.com/search?q=%22connection+pool+exhausted%22+redis&oq=%22connection+pool+exhausted%22+redis&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "\"connection pool exhausted\" redis",
+  "google_domain": "google.com",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "\"connection pool exhausted\" redis",
+  "total_results": 3200,
+  "time_taken_displayed": 0.17,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "Spring Boot - Redis Cache Connection Pool Exhausted ...",
+   "link": "https://stackoverflow.com/questions/50925150/spring-boot-redis-cache-connection-pool-exhausted-after-few-requests",
+   "snippet": "Spring Boot - Redis Cache Connection Pool Exhausted After Few Requests · why it is not closing connections ? · why it is not able to fetch the ...",
+   "snippet_highlighted_words": [
+    "Redis",
+    "Connection Pool Exhausted"
+   ],
+   "date": "8 years ago"
+  },
+  {
+   "position": 2,
+   "title": "Connection pool exhausted! error in Redis Cluster #479",
+   "link": "https://github.com/redisson/redisson/issues/479",
+   "snippet": "We constantly have \"connection pool exhausted\" errors on our env. The configuration is : 3 machines with 1 master and 1 slave on each machine.",
+   "snippet_highlighted_words": [
+    "connection pool exhausted"
+   ],
+   "date": "Apr 24, 2016"
+  },
+  {
+   "position": 3,
+   "title": "How to Handle Redis Connection Exhaustion",
+   "link": "https://oneuptime.com/blog/post/2026-03-31-redis-connection-exhaustion/view",
+   "snippet": "You can also check pool-level errors in your application logs for messages like \"Connection pool exhausted\" or \"Timeout waiting for connection ...",
+   "snippet_highlighted_words": [
+    "Connection pool exhausted"
+   ],
+   "date": "Mar 31, 2026"
+  },
+  {
+   "position": 4,
+   "title": "Redis Connection Pool Exhausted",
+   "link": "https://humansfix.ai/guides/claude-code/redis-connection-pooling-issue",
+   "snippet": "Redis Connection Pool Exhausted. Your app works for hours, then Redis connections run out. Find leaked connections, set pool limits and ...",
+   "snippet_highlighted_words": [
+    "Redis Connection Pool Exhausted",
+    "Redis"
+   ],
+   "date": "Nov 7, 2026"
+  },
+  {
+   "position": 5,
+   "title": "Redis Went Down and Took Our Entire App With It - Dev Genius",
+   "link": "https://blog.devgenius.io/redis-went-down-and-took-our-entire-app-with-it-71408d8491c2",
+   "snippet": "redis = Redis() # Don't do this # Connection pool exhausted in 10 minutes. The thundering herd: # Cache expires # 1000 requests hit at once",
+   "snippet_highlighted_words": [
+    "redis",
+    "Redis",
+    "Connection pool exhausted"
+   ],
+   "date": "Mar 26, 2026"
+  },
+  {
+   "position": 6,
+   "title": "Error handling | Docs",
+   "link": "https://redis.io/docs/latest/develop/clients/error-handling/",
+   "snippet": "Resource errors occur when Redis runs out of resources or hits limits. Common causes: Memory limit reached; Connection pool exhausted; Too many connections; Key ...",
+   "snippet_highlighted_words": [
+    "Redis",
+    "Connection pool exhausted"
+   ]
+  },
+  {
+   "position": 7,
+   "title": "Bug: Redis connection pool exhaustion on /downloads ...",
+   "link": "https://github.com/python/pythondotorg/issues/2990",
+   "snippet": "... redis.exceptions.ConnectionError: Connection pool exhausted. Unable to acquire connection within timeout. # Relevant files for investigation ...",
+   "snippet_highlighted_words": [
+    "redis",
+    "Connection pool exhausted"
+   ],
+   "date": "May 3, 2026"
+  },
+  {
+   "position": 8,
+   "title": "How to Fix 'Connection Pool Exhausted' Errors",
+   "link": "https://oneuptime.com/blog/post/2026-01-24-connection-pool-exhausted-errors/view",
+   "snippet": "How to Fix 'Connection Pool Exhausted' Errors. Learn how to diagnose and fix connection pool exhaustion errors in databases and services, ...",
+   "snippet_highlighted_words": [
+    "Connection Pool Exhausted"
+   ],
+   "date": "Jan 24, 2026"
+  },
+  {
+   "position": 9,
+   "title": "Spring Boot HikariCP Connection Pool Exhausted: How to ...",
+   "link": "https://medium.com/javarevisited/spring-boot-hikaricp-connection-pool-exhausted-how-to-find-the-real-cause-9b28dfa99aa3",
+   "snippet": "Spring Boot HikariCP Connection Pool Exhausted: How to Find the Real Cause. Why increasing maximumPoolSize often fails, how to diagnose ...",
+   "snippet_highlighted_words": [
+    "Connection Pool Exhausted"
+   ]
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=%22connection+pool+exhausted%22+redis&start=10"
+ },
+ "ai_overview": {
+  "page_token": "trimmed"
+ }
+}

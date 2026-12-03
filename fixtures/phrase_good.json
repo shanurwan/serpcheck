@@ -1,0 +1,122 @@
+{
+ "search_metadata": {
+  "id": "6b1112eb1389b1fc5c6eaf36",
+  "status": "Success",
+  "created_at": "2026-12-03 06:57:47 UTC",
+  "google_url": "https://www.google.com/search?q=postgres&oq=postgres&sourceid=chrome&ie=UTF-8&as_epq=connection pool exhausted"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "postgres",
+  "google_domain": "google.com",
+  "device": "desktop",
+  "as_epq": "connection pool exhausted"
+ },
+ "search_information": {
+  "query_displayed": "postgres \"connection pool exhausted\"",
+  "total_results": 1250,
+  "time_taken_displayed": 0.19,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "The connection pool has been exhausted, either raise 'Max ...",
+   "link": "https://github.com/npgsql/npgsql/issues/5156",
+   "snippet": "It's the only clue I have as to why \"connection pool exhausted\" error appears when connections are closed properly. A connection, as I ...",
+   "snippet_highlighted_words": [
+    "connection pool exhausted"
+   ],
+   "date": "Jul 13, 2023"
+  },
+  {
+   "position": 2,
+   "title": "Error with Npgsql: \"The connection pool has been ...",
+   "link": "https://community.cratedb.com/t/error-with-npgsql-the-connection-pool-has-been-exhausted-either-raise-maxpoolsize-currently-100-or-timeout-currently-15-seconds/729",
+   "snippet": "... connection pool exhausted” might be exactly the same as usually seen in overcommitment situations. Background about cloud networking ...",
+   "snippet_highlighted_words": [
+    "connection pool exhausted"
+   ],
+   "date": "Jun 16, 2021"
+  },
+  {
+   "position": 3,
+   "title": "Net Core connection pool exhausted (postgres) under ...",
+   "link": "https://stackoverflow.com/questions/64899898/net-core-connection-pool-exhausted-postgres-under-heavy-load-spike-when-new",
+   "snippet": ".Net Core connection pool exhausted (postgres) under heavy load spike, when new pod instances are created · This helped a lot, but did not solve ...",
+   "snippet_highlighted_words": [
+    "connection pool exhausted",
+    "postgres"
+   ],
+   "date": "6 years ago"
+  },
+  {
+   "position": 4,
+   "title": "Azure PostgreSQL flexible server connection pool exhausted",
+   "link": "https://learn.microsoft.com/en-us/answers/questions/1464087/azure-postgresql-flexible-server-connection-pool-e",
+   "snippet": "Azure PostgreSQL flexible server connection pool exhausted ... Dear Team,. For the past 2-4 weeks, I have been facing a persistent challenge ...",
+   "snippet_highlighted_words": [
+    "PostgreSQL",
+    "connection pool exhausted"
+   ],
+   "date": "Dec 18, 2023"
+  },
+  {
+   "position": 5,
+   "title": "How to Fix 'Connection Pool Exhausted' Errors",
+   "link": "https://oneuptime.com/blog/post/2026-01-24-connection-pool-exhausted-errors/view",
+   "snippet": "How to Fix 'Connection Pool Exhausted' Errors. Learn how to diagnose and fix connection pool exhaustion errors in databases and services, ...",
+   "snippet_highlighted_words": [
+    "Connection Pool Exhausted"
+   ],
+   "date": "Jan 24, 2026"
+  },
+  {
+   "position": 6,
+   "title": "PostgreSQL Connection Pool Exhausted in Kubernetes",
+   "link": "https://www.atatus.com/blog/postgresql-connection-pool-exhausted-kubernetes/",
+   "snippet": "1) What does \"PostgreSQL connection pool exhausted\" mean? It means every connection in the application-side pool is checked out and in use, so a ...",
+   "snippet_highlighted_words": [
+    "PostgreSQL connection pool exhausted"
+   ],
+   "date": "Jul 28, 2026"
+  },
+  {
+   "position": 7,
+   "title": "Connection Pool Exhausted · Issue #3041 · npgsql ...",
+   "link": "https://github.com/npgsql/npgsql/issues/3041",
+   "snippet": "Connection Pool Exhausted #3041. New issue. Copy link. New issue. Copy ... postgres and pool and lead application developers related connections.",
+   "snippet_highlighted_words": [
+    "Connection Pool Exhausted",
+    "postgres"
+   ],
+   "date": "Jun 24, 2020"
+  },
+  {
+   "position": 8,
+   "title": "Python Postgres psycopg2 ThreadedConnectionPool ...",
+   "link": "https://dba.stackexchange.com/questions/196656/python-postgres-psycopg2-threadedconnectionpool-exhausted",
+   "snippet": "... connection pool exhausted . I though the connections I used have been closed by this line: tcp.putconn(conn, close=True). But I guess ...",
+   "snippet_highlighted_words": [
+    "connection pool exhausted"
+   ],
+   "date": "Jan 30, 2018"
+  },
+  {
+   "position": 9,
+   "title": "PostgreSQL Connection Pool Exhaustion Explained in ...",
+   "link": "https://www.c-sharpcorner.com/article/postgresql-connection-pool-exhaustion-explained-in-simple-words/?srsltid=AY6E9615SLt0ZjHnDW5KHa8vWcB3zPZ_Pfxhsn4CBEVhkpcfhWQPHjPX",
+   "snippet": "Errors like “too many connections” or “connection pool exhausted”. Threads stuck waiting for a connection. Increased retry storms. From the ...",
+   "snippet_highlighted_words": [
+    "connection pool exhausted"
+   ],
+   "date": "Jan 22, 2026"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?as_epq=connection+pool+exhausted&device=desktop&engine=google&google_domain=google.com&q=postgres+%22connection+pool+exhausted%22&start=10"
+ },
+ "ai_overview": {
+  "page_token": "trimmed"
+ }
+}

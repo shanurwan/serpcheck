@@ -1,0 +1,36 @@
+created_at,search_id,q,as_epq,start,total_results,results,phrase_highlighted,query_displayed,verdict
+2026-12-02 09:40:17 UTC,6b0fe78107810679d88c3a5c,postgres,connection pool exhausted,,61,8,1,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:55:25 UTC,6b11125d16c0e2d0db5c80b8,postgres,connection pool exhausted,10,60,10,1,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:55:26 UTC,6b11125ef479a3dbf52b310e,"postgres ""connection pool exhausted""",connection pool exhausted,10,66,10,1,"postgres ""connection pool exhausted"" ""connection pool exhausted""",relaxed
+2026-12-03 06:55:27 UTC,6b11125f69ae7ad3882f1360,"""connection pool exhausted"" pgbouncer ""statement_timeout"" helm",,,3,3,2,"""connection pool exhausted"" pgbouncer ""statement_timeout"" helm",honoured
+2026-12-03 06:55:58 UTC,6b11127e0a766750145497f9,postgres,connection pool exhausted,,84,7,0,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:56:00 UTC,6b111280122bd1be157e88cb,postgres,connection pool exhausted,10,62,10,0,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:56:01 UTC,6b111281e7a2a94d2d5a57ca,"postgres ""connection pool exhausted""",connection pool exhausted,10,64,10,1,"postgres ""connection pool exhausted"" ""connection pool exhausted""",relaxed
+2026-12-03 06:56:03 UTC,6b111283602a0c6bad432a2e,postgres,connection pool exhausted,10,1250,10,9,"postgres ""connection pool exhausted""",honoured
+2026-12-03 06:56:05 UTC,6b111285f479a3c6bf578ac5,"postgres ""connection pool exhausted""",connection pool exhausted,10,6730,10,8,"postgres ""connection pool exhausted"" ""connection pool exhausted""",honoured
+2026-12-03 06:56:17 UTC,6b1112914a99b782d6acd542,postgres,connection pool exhausted,10,61,10,1,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:56:19 UTC,6b111293cd93e82817b8a4a6,"postgres ""connection pool exhausted""",connection pool exhausted,10,62,10,1,"postgres ""connection pool exhausted"" ""connection pool exhausted""",relaxed
+2026-12-03 06:56:30 UTC,6b11129ea02ca9a31d1a1c89,postgres,connection pool exhausted,10,64,10,2,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:56:32 UTC,6b1112a02691dbcdaf568937,"postgres ""connection pool exhausted""",connection pool exhausted,10,61,10,1,"postgres ""connection pool exhausted"" ""connection pool exhausted""",relaxed
+2026-12-03 06:57:41 UTC,6b1112e5e7a2a9018a7290be,"postgres ""connection pool exhausted""",,10,9450,10,6,"postgres ""connection pool exhausted""",honoured
+2026-12-03 06:57:42 UTC,6b1112e62bcc24e2287cec2b,"postgres ""connection pool exhausted""",,10,61,10,1,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:57:43 UTC,6b1112e7f479a3d4593cb42a,"postgres ""connection pool exhausted""",,10,9450,10,6,"postgres ""connection pool exhausted""",honoured
+2026-12-03 06:57:44 UTC,6b1112e8b00257e4b193a583,"postgres ""connection pool exhausted""",,10,64,10,1,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:57:45 UTC,6b1112e98b61d6797ddf00d6,"postgres ""connection pool exhausted""",,10,85,10,0,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:57:46 UTC,6b1112eabad3e1d9f530e85c,postgres,connection pool exhausted,,64,8,0,"postgres ""connection pool exhausted""",relaxed
+2026-12-03 06:57:47 UTC,6b1112eb1389b1fc5c6eaf36,postgres,connection pool exhausted,,1250,9,9,"postgres ""connection pool exhausted""",honoured
+2026-12-03 06:57:49 UTC,6b1112edc8816b54a2ab0af5,postgres,connection pool exhausted,,1250,9,9,"postgres ""connection pool exhausted""",honoured
+2026-12-03 06:57:50 UTC,6b1112ee9b4f1f217ead5e27,postgres,connection pool exhausted,,1250,9,9,"postgres ""connection pool exhausted""",honoured
+2026-12-03 06:58:07 UTC,6b1112ffe976d0beb02a6490,"""pod has unbound immediate PersistentVolumeClaims""",,,4120,9,8,"""pod has unbound immediate PersistentVolumeClaims""",honoured
+2026-12-03 06:58:10 UTC,6b11130214e5c2b92de28640,"""pod has unbound immediate PersistentVolumeClaims""",,,3960,9,8,"""pod has unbound immediate PersistentVolumeClaims""",honoured
+2026-12-03 06:58:13 UTC,6b1113058d50e65cf143045d,"""pod has unbound immediate PersistentVolumeClaims""",,,4120,9,8,"""pod has unbound immediate PersistentVolumeClaims""",honoured
+2026-12-03 06:58:25 UTC,6b111311ea58e8e6a940a8ec,"""pod has unbound immediate PersistentVolumeClaims""",,,3960,9,8,"""pod has unbound immediate PersistentVolumeClaims""",honoured
+2026-12-03 06:58:28 UTC,6b1113144bd857e5b87f9aee,"""pod has unbound immediate PersistentVolumeClaims""",,,3950,9,8,"""pod has unbound immediate PersistentVolumeClaims""",honoured
+2026-12-03 06:58:52 UTC,6b11132cc8816b0f709e17c7,"""connection pool exhausted"" redis",,,48,8,0,"""connection pool exhausted"" redis",relaxed
+2026-12-03 06:58:55 UTC,6b11132f2338ef9ec59aa233,"""connection pool exhausted"" redis",,,3200,9,9,"""connection pool exhausted"" redis",honoured
+2026-12-03 06:58:56 UTC,6b11133014e5c2b8127bd15c,"""connection pool exhausted"" redis",,,3380,9,9,"""connection pool exhausted"" redis",honoured
+2026-12-03 06:58:57 UTC,6b11133179ac9a7fa6f85c5b,"""connection pool exhausted"" redis",,,3380,9,9,"""connection pool exhausted"" redis",honoured
+2026-12-03 06:59:00 UTC,6b11133434b8a5be6113617d,"""connection pool exhausted"" redis",,,3100,9,8,"""connection pool exhausted"" redis",honoured
+2026-12-03 07:03:07 UTC,6b11142b9725586753b44ff8,postgres,connection pool exhausted,,1250,9,9,"postgres ""connection pool exhausted""",honoured
+2026-12-03 07:03:10 UTC,6b11142e287034faae98b4bc,postgres,connection pool exhausted,,1250,9,9,"postgres ""connection pool exhausted""",honoured
+2026-12-03 07:03:11 UTC,6b11142f16c0e2c8ccdaf6fa,postgres,connection pool exhausted,,1450,9,9,"postgres ""connection pool exhausted""",honoured

@@ -1,0 +1,110 @@
+{
+ "search_metadata": {
+  "id": "6b111260739fd7b7ab7c22e8",
+  "status": "Success",
+  "created_at": "2026-12-03 06:55:28 UTC",
+  "google_url": "https://www.google.com/search?q=kubernetes+release&oq=kubernetes+release&hl=ja&gl=jp&sourceid=chrome&ie=UTF-8"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "kubernetes release",
+  "google_domain": "google.com",
+  "hl": "ja",
+  "gl": "jp",
+  "device": "desktop"
+ },
+ "search_information": {
+  "query_displayed": "kubernetes release",
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "リリース",
+   "link": "https://kubernetes.io/ja/releases/",
+   "snippet": "Kubernetesプロジェクトは、最新の3つのマイナーリリース(1.37、1.36、1.35)のリリースブランチをメンテナンスしています。 Kubernetes 1.19以降のバージョンは、約1 ...",
+   "snippet_highlighted_words": [
+    "Kubernetes",
+    "リリース",
+    "リリース",
+    "Kubernetes"
+   ]
+  },
+  {
+   "position": 2,
+   "title": "Releases · kubernetes/kubernetes",
+   "link": "https://github.com/kubernetes/kubernetes/releases",
+   "snippet": "Production-Grade Container Scheduling and Management - Releases · kubernetes/kubernetes.",
+   "snippet_highlighted_words": [
+    "Sche"
+   ]
+  },
+  {
+   "position": 3,
+   "title": "Kubernetes v1.38 Release Information",
+   "link": "https://www.kubernetes.dev/resources/release/",
+   "snippet": "Information regarding the current release cycle including important dates, Release Team contact information, tracking spreadsheets and more!",
+   "snippet_highlighted_words": [
+    "current release cycle"
+   ]
+  },
+  {
+   "position": 4,
+   "title": "Kubernetes バージョンアップ情報 | OSSサポートの ...",
+   "link": "https://openstandia.jp/oss_info/kubernetes/version/",
+   "snippet": "［VerUP］Kubernetes 1.37.2（リリース日:2026/10/28）. バージョン：1.37.2; リリース日：2026/10/28; リリースノート： https://github.com/kubernetes/kubernetes/ ...",
+   "snippet_highlighted_words": [
+    "リリース日:2026/10/28"
+   ]
+  },
+  {
+   "position": 5,
+   "title": "EKS の Kubernetes バージョンライフサイクルを理解する",
+   "link": "https://docs.aws.amazon.com/ja_jp/eks/latest/userguide/kubernetes-versions.html",
+   "snippet": "コミュニティでは、平均して 4 か月に一度、新しい Kubernetes のマイナーバージョン ( 1.37 など) をリリースしています。Amazon EKS はマイナーバージョンのアップ ...",
+   "snippet_highlighted_words": [
+    "Kubernetes",
+    "リリース"
+   ]
+  },
+  {
+   "position": 6,
+   "title": "Kubernetes",
+   "link": "https://endoflife.date/kubernetes",
+   "snippet": "Kubernetes ; 1.37, 3 months ago. (26 Aug 2026). Ends in 9 months. (28 Aug 2027) ; 1.36, 7 months ago. (22 Apr 2026). Ends in 4 months and 3 weeks.",
+   "snippet_highlighted_words": [
+    "Kubernetes"
+   ],
+   "date": "7 日前"
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=jp&google_domain=google.com&hl=ja&q=kubernetes+release&start=10"
+ },
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "現在の最新マイナーリリースは Kubernetes 1.37（最新パッチ：1.37.2）で、次の v1.38.0 は [ハイライトの開始] 2026年12月16日 [ハイライトの終了] にリリース予定です。詳細は Kubernetes リリース や GitHub リリースページ をご確認ください。",
+    "snippet_links": [
+     {
+      "text": "Kubernetes リリース",
+      "link": "https://kubernetes.io/ja/releases/"
+     },
+     {
+      "text": "GitHub リリースページ",
+      "link": "https://github.com/kubernetes/kubernetes/releases"
+     }
+    ],
+    "snippet_highlighted_words": [
+     "[ハイライトの開始] 2026年12月16日 [ハイライトの終了]"
+    ],
+    "reference_indexes": [
+     0,
+     2,
+     3
+    ]
+   }
+  ]
+ }
+}

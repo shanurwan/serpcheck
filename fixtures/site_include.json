@@ -1,0 +1,117 @@
+{
+ "search_metadata": {
+  "id": "6b0fe783fb76206cd873bea2",
+  "status": "Success",
+  "created_at": "2026-12-02 09:40:19 UTC",
+  "google_url": "https://www.google.com/search?q=retry+backoff&oq=retry+backoff&sourceid=chrome&ie=UTF-8&as_dt=i&as_sitesearch=docs.python.org"
+ },
+ "search_parameters": {
+  "engine": "google",
+  "q": "retry backoff",
+  "google_domain": "google.com",
+  "device": "desktop",
+  "as_dt": "i",
+  "as_sitesearch": "docs.python.org"
+ },
+ "search_information": {
+  "query_displayed": "retry backoff site:docs.python.org",
+  "total_results": 81,
+  "time_taken_displayed": 0.16,
+  "organic_results_state": "Results for exact spelling"
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "Regression tests package for Python",
+   "link": "https://docs.python.org/3/library/test.html",
+   "snippet": "Wait strategy that applies exponential backoff. Run the loop body until break stops the loop. Sleep at each loop iteration, but not at the first iteration.",
+   "snippet_highlighted_words": [
+    "exponential backoff"
+   ]
+  },
+  {
+   "position": 2,
+   "title": "Changelog — Python 3.15.2 documentation",
+   "link": "https://docs.python.org/3/whatsnew/changelog.html",
+   "snippet": "sampling , without the page cache. This removes a redundant retry on macOS that can read a replacement chunk after the target process reuses the same address.",
+   "snippet_highlighted_words": [
+    "retry"
+   ]
+  },
+  {
+   "position": 3,
+   "title": "Logging handlers",
+   "link": "https://docs.python.org/3/library/logging.handlers.html",
+   "snippet": "The most likely cause is a lost connection. Closes the socket so that we can retry on the next event. failure, uses an exponential back-off algorithm. ...",
+   "snippet_highlighted_words": [
+    "retry",
+    "exponential back-off"
+   ]
+  },
+  {
+   "position": 4,
+   "title": "Changelog — Python 3.11.18 documentation",
+   "link": "https://docs.python.org/3.11/whatsnew/changelog.html",
+   "snippet": "Use exponential backoff for specialization counters in the interpreter. Can reduce the number of failed specializations significantly and avoid ...",
+   "snippet_highlighted_words": [
+    "Use exponential backoff for specialization counters in the interpreter"
+   ],
+   "date": "Oct 25, 2026"
+  },
+  {
+   "position": 5,
+   "title": "logging.handlers.rst.txt",
+   "link": "https://docs.python.org/zh-cn/2.7/_sources/library/logging.handlers.rst.txt",
+   "snippet": "Tries to create a socket; on failure, uses an exponential back-off algorithm. On initial failure, the handler will drop the message it was trying to send ...",
+   "snippet_highlighted_words": [
+    "exponential back-off"
+   ]
+  },
+  {
+   "position": 6,
+   "title": "Changelog — Python 3.13.18 documentation",
+   "link": "https://docs.python.org/3.13/whatsnew/changelog.html",
+   "snippet": "Use exponential backoff to reduce the number of failed tier 2 optimization attempts by over 99%.",
+   "snippet_highlighted_words": [
+    "Use exponential backoff"
+   ],
+   "date": "Oct 25, 2026"
+  },
+  {
+   "position": 7,
+   "title": "Changelog — Python 3.12.16 documentation",
+   "link": "https://docs.python.org/3.12/whatsnew/changelog.html",
+   "snippet": "Use exponential backoff for specialization counters in the interpreter. Can reduce the number of failed specializations significantly and avoid slowdown",
+   "snippet_highlighted_words": [
+    "Use exponential backoff for specialization counters in the interpreter"
+   ]
+  },
+  {
+   "position": 8,
+   "title": "Synchronization Primitives",
+   "link": "https://docs.python.org/3/library/asyncio-sync.html",
+   "snippet": "When the lock is locked, reset it to unlocked and return. If the lock is unlocked, a RuntimeError is raised."
+  },
+  {
+   "position": 9,
+   "title": "Changelog — Python 3.14.10 documentation",
+   "link": "https://docs.python.org/3.14/whatsnew/changelog.html",
+   "snippet": "All counters now use the same exponential backoff. The counter for JUMP_BACKWARD starts counting down from 16. The temperature in side exits starts counting ...",
+   "snippet_highlighted_words": [
+    "All counters now use the same exponential backoff"
+   ]
+  },
+  {
+   "position": 10,
+   "title": "test --- بسته آزمون‌های رگرسیون برای پایتون",
+   "link": "https://docs.python.org/fa/3.15/library/test.html",
+   "snippet": "راهبرد انتظاری که عقب‌نشینی نمایی (exponential backoff) را اعمال می‌کند. بدنه حلقه را تا زمانی که break حلقه را متوقف کند، اجرا کنید. در هر تکرار حلقه مکث ...",
+   "snippet_highlighted_words": [
+    "exponential backoff"
+   ]
+  }
+ ],
+ "serpapi_pagination": {
+  "next": "https://serpapi.com/search.json?as_dt=i&as_sitesearch=docs.python.org&device=desktop&engine=google&google_domain=google.com&q=retry+backoff+site%3Adocs.python.org&start=10"
+ }
+}
